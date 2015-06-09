@@ -2,4 +2,4 @@
 
 ## Common issues
 
-- Error at installation, `Asgard has already been installed.` error.
+- [Error at install, can't reinstall it](https://github.com/AsgardCms/Platform/wiki/Error-at-install,-can't-reinstall-it)
