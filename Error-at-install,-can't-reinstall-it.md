@@ -9,11 +9,11 @@ Steps:
     Welcome!                              
     Starting the installation process...  
                                         
-   Enter your database host [localhost]:  
-   Enter your database name []:  asgardcms
-   Enter your database username [root]:  
-   Enter your database password []:  
-   Database successfully configured
+    Enter your database host [localhost]:  
+    Enter your database name []:  asgardcms
+    Enter your database username [root]:  
+    Enter your database password []:  
+    Database successfully configured
                                      
       User Module                        
     Starting the User Module setup...  
