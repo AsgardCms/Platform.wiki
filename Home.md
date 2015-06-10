@@ -3,3 +3,4 @@
 ## Common issues
 
 - [Error at install, can't reinstall it](https://github.com/AsgardCms/Platform/wiki/Error-at-install,-can't-reinstall-it)
+- [theme.json file does not exist at []](https://github.com/AsgardCms/Platform/wiki/theme.json-file-does-not-exist-at-%5B%5D)
