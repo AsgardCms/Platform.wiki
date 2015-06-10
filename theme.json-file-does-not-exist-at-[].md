@@ -1,4 +1,4 @@
-## Error
+## Problem
 
 Only on homestead, you may get one of the following errors:
 
