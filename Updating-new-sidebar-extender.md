@@ -10,3 +10,4 @@ Change the following type hints:
 - `SidebarItem` => `Maatwebsite\Sidebar\Item`
 
 In `app/Http/Kernel.php` add the following middleware `'Maatwebsite\Sidebar\Middleware\ResolveSidebars',` after `ShareErrorsFromSession`, in the protected `$middleware` property.
+
