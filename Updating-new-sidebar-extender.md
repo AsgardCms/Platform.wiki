@@ -11,3 +11,5 @@ Change the following type hints:
 
 In `app/Http/Kernel.php` add the following middleware `'Maatwebsite\Sidebar\Middleware\ResolveSidebars',` after `ShareErrorsFromSession`, in the protected `$middleware` property.
 
+Delete the published views for the Sidebar package, located at `resources/views/vendor/sidebar`. Then publish the views again, `php artisan vendor:publish`. 
+Next, open `resources/views/vendor/sidebar/group.php`, and rename the css class `menu-title` to `header`.
