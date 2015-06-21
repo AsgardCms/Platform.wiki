@@ -1,5 +1,9 @@
 # AsgardCms wiki
 
+## Changes
+
+- [Updating to new SidebarExtender class](https://github.com/AsgardCms/Platform/wiki/updating-new-sidebar-extender)
+
 ## Common issues
 
 - [Error at install, can't reinstall it](https://github.com/AsgardCms/Platform/wiki/Error-at-install,-can't-reinstall-it)
