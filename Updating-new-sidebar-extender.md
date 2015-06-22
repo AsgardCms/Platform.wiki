@@ -20,3 +20,8 @@ In `app/Http/Kernel.php` add the following middleware `'Maatwebsite\Sidebar\Midd
 Delete the published views for the Sidebar package, located at `resources/views/vendor/sidebar`. Then publish the views again, `php artisan vendor:publish`. 
 
 Next, open `resources/views/vendor/sidebar/group.php`, and rename the css class `menu-title` to `header`.
+
+
+### Removed `BaseSidebarViewComposer`
+
+If you were extending this composer, you have to remove the `extends` and inject the Authentication contract on your view composer.
