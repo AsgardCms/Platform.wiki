@@ -11,4 +11,4 @@ This errors means you have Xdebug installed on your machine.
 
 ## Solution
 
-Increase you max nesting level to a value higher than 100, check out the [xdebug configuration](http://xdebug.org/docs/all_settings) options.
+Increase you max nesting level to a value higher than 100, check out the [xdebug configuration](http://xdebug.org/docs/all_settings#max_nesting_level) options.
